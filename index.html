@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ZAI WorkLab（ザイ・ワークラボ）は、生成AI・Microsoft 365・データ活用・業務改善・ノーコード／ローコードを、初心者や非プログラマーにも「そのまま使える」形で届ける実務型の学習ブランドです。">
+  <meta name="theme-color" content="#1E3A5F">
+
+  <!-- OGP -->
+  <meta property="og:title" content="ZAI WorkLab — AI for Everyday Work">
+  <meta property="og:description" content="毎日の仕事にAIを。実務で使える、初心者のためのAI活用ラボ。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://Ai-Stream.github.io/zai-worklab-site/">
+  <meta property="og:image" content="assets/images/logo.jpeg">
+
+  <title>ZAI WorkLab — AI for Everyday Work</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- スキップリンク（アクセシビリティ） -->
+  <a href="#main-content" class="skip-link">メインコンテンツへスキップ</a>
+
+  <!-- ============================================================
+       ヘッダー / ナビゲーション
+  ============================================================ -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+
+      <!-- ロゴ -->
+      <a href="index.html" class="site-logo" aria-label="ZAI WorkLab トップページ">
+        <img
+          src="assets/images/logo.jpeg"
+          alt="ZAI WorkLab ロゴ"
+          class="site-logo__img"
+          width="42"
+          height="42"
+        >
+        <div class="site-logo__text">
+          <span class="site-logo__name">ZAI <span>WorkLab</span></span>
+          <span class="site-logo__tagline">AI for Everyday Work</span>
+        </div>
+      </a>
+
+      <!-- ハンバーガーボタン（モバイル） -->
+      <button
+        class="nav-toggle"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="global-nav"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <!-- グローバルナビ -->
+      <nav class="global-nav" id="global-nav" aria-label="グローバルナビゲーション">
+        <ul class="nav-list" role="list">
+          <li class="nav-list__item"><a href="index.html">ホーム</a></li>
+          <li class="nav-list__item"><a href="#topics">学べるテーマ</a></li>
+          <li class="nav-list__item"><a href="#channels">発信チャンネル</a></li>
+          <li class="nav-list__item"><a href="about.html">このサイトについて</a></li>
+        </ul>
+        <!-- ====== 外部リンクURLは下記を差し替え ====== -->
+        <a href="https://www.udemy.com/user/[YOUR-UDEMY-PROFILE]/" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
+          Udemyで学ぶ
+        </a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ============================================================
+       メインコンテンツ
+  ============================================================ -->
+  <main id="main-content">
+
+    <!-- ----------------------------------------------------------
+         ヒーロー
+    ---------------------------------------------------------- -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero__decor" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero__content">
+
+          <div class="hero__badge" aria-label="新着情報">
+            AI for Everyday Work
+          </div>
+
+          <h1 class="hero__title" id="hero-heading">
+            毎日の仕事に、<br>
+            <em>AIを取り入れよう。</em>
+          </h1>
+
+          <p class="hero__subtitle">
+            ZAI WorkLabは、生成AI・Microsoft 365・データ活用・業務改善・ノーコード／ローコードを、<strong>初心者や非プログラマーにも「そのまま使える」</strong>形で届ける実務型の学習ブランドです。
+          </p>
+
+          <div class="hero__actions">
+            <!-- ====== CTA URL は下記を差し替え ====== -->
+            <a href="#topics" class="btn btn--hero-primary">
+              学べるテーマを見る
+            </a>
+            <a href="about.html" class="btn btn--hero-outline">
+              ZAI WorkLabとは
+            </a>
+          </div>
+
+          <div class="hero__stats" aria-label="提供コンテンツ数">
+            <div class="hero__stat-item">
+              <span class="hero__stat-num">6</span>
+              <span class="hero__stat-label">学習テーマ</span>
+            </div>
+            <div class="hero__stat-item">
+              <span class="hero__stat-num">5</span>
+              <span class="hero__stat-label">発信チャンネル</span>
+            </div>
+            <div class="hero__stat-item">
+              <span class="hero__stat-num">0</span>
+              <span class="hero__stat-label">専門知識前提</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ロゴビジュアル（PC） -->
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__logo-wrap">
+            <img
+              src="assets/images/logo.jpeg"
+              alt=""
+              class="hero__logo-img"
+              width="180"
+              height="180"
+            >
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------
+         提供価値（5つの強み）
+    ---------------------------------------------------------- -->
+    <section class="section section--alt" id="values" aria-labelledby="values-heading">
+      <div class="container">
+
+        <header class="section__header fade-in">
+          <span class="section__eyebrow">なぜ ZAI WorkLab か</span>
+          <h2 class="section__title" id="values-heading">
+            ZAI WorkLab が大切にしている<br>5つのこと
+          </h2>
+          <p class="section__desc">
+            AIを学ぶことが目的ではなく、日常業務を少しずつ変えていくこと。<br>
+            そのための5つの価値観を、すべてのコンテンツに込めています。
+          </p>
+        </header>
+
+        <ul class="values-grid" role="list">
+
+          <li class="value-card fade-in fade-in--delay-1">
+            <div class="value-card__icon" aria-hidden="true">💡</div>
+            <h3 class="value-card__title">分かりやすさ</h3>
+            <p class="value-card__desc">
+              専門用語やプログラミング知識を前提とせず、どなたでも理解できる言葉で説明します。
+            </p>
+          </li>
+
+          <li class="value-card fade-in fade-in--delay-2">
+            <div class="value-card__icon" aria-hidden="true">🔧</div>
+            <h3 class="value-card__title">実務性</h3>
+            <p class="value-card__desc">
+              明日からすぐ使える手順・テンプレート・事例・コードを提供します。概念だけの学習は最小限に。
+            </p>
+          </li>
+
+          <li class="value-card fade-in fade-in--delay-3">
+            <div class="value-card__icon" aria-hidden="true">🔁</div>
+            <h3 class="value-card__title">再現性</h3>
+            <p class="value-card__desc">
+              特定の人だけでなく、職場の誰もが同じように再現できる方法を重視します。
+            </p>
+          </li>
+
+          <li class="value-card fade-in fade-in--delay-4">
+            <div class="value-card__icon" aria-hidden="true">📈</div>
+            <h3 class="value-card__title">継続性</h3>
+            <p class="value-card__desc">
+              一度きりで終わらず、日常業務に定着し、業務改善を継続できる仕組みを提供します。
+            </p>
+          </li>
+
+          <li class="value-card fade-in fade-in--delay-5">
+            <div class="value-card__icon" aria-hidden="true">🛡️</div>
+            <h3 class="value-card__title">信頼性</h3>
+            <p class="value-card__desc">
+              AIの限界・リスク・情報管理の注意点も正直に伝えます。正確な理解のうえで活用する力を育てます。
+            </p>
+          </li>
+
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------
+         学べるテーマ（Topics）
+    ---------------------------------------------------------- -->
+    <section class="section" id="topics" aria-labelledby="topics-heading">
+      <div class="container">
+
+        <header class="section__header fade-in">
+          <span class="section__eyebrow">Topics</span>
+          <h2 class="section__title" id="topics-heading">学べるテーマ</h2>
+          <p class="section__desc">
+            生成AIから Excel・Teams 活用、データ分析、業務フロー改善まで。<br>
+            ビジネスパーソンの日常業務に直結するテーマを体系的に学べます。
+          </p>
+        </header>
+
+        <ul class="topics-grid" role="list">
+
+          <!-- 生成AI -->
+          <li class="topic-card topic-ai fade-in" tabindex="0">
+            <div class="topic-card__header">
+              <div class="topic-card__icon" aria-hidden="true">🤖</div>
+              <h3 class="topic-card__title">生成AI</h3>
+            </div>
+            <p class="topic-card__desc">
+              ChatGPTなどの生成AIを仕事に取り入れる基礎から応用まで。プロンプトの書き方、調査・要約・文章作成、資料作成、AIエージェント活用、情報管理の注意点まで幅広く学べます。
+            </p>
+            <div class="topic-card__tags" aria-label="含まれるツール・キーワード">
+              <span class="tag">ChatGPT</span>
+              <span class="tag">プロンプト設計</span>
+              <span class="tag">AIエージェント</span>
+              <span class="tag">情報管理</span>
+            </div>
+            <span class="topic-card__arrow" aria-hidden="true">→</span>
+          </li>
+
+          <!-- Microsoft 365 -->
+          <li class="topic-card topic-m365 fade-in fade-in--delay-1" tabindex="0">
+            <div class="topic-card__header">
+              <div class="topic-card__icon" aria-hidden="true">📊</div>
+              <h3 class="topic-card__title">Microsoft 365</h3>
+            </div>
+            <p class="topic-card__desc">
+              Excel・PowerPoint・Word・Outlook・Teams・SharePoint・OneDriveを効率的に使いこなす実践スキル。Microsoft 365 Copilotの活用方法も含みます。
+            </p>
+            <div class="topic-card__tags" aria-label="含まれるツール・キーワード">
+              <span class="tag">Excel</span>
+              <span class="tag">Teams</span>
+              <span class="tag">SharePoint</span>
+              <span class="tag">Copilot</span>
+            </div>
+            <span class="topic-card__arrow" aria-hidden="true">→</span>
+          </li>
+
+          <!-- データ活用 -->
+          <li class="topic-card topic-data fade-in fade-in--delay-2" tabindex="0">
+            <div class="topic-card__header">
+              <div class="topic-card__icon" aria-hidden="true">📉</div>
+              <h3 class="topic-card__title">データ活用</h3>
+            </div>
+            <p class="topic-card__desc">
+              Excel・Power Query・Python・pandasを使ったデータ整理と集計、Power BIによる可視化、大容量データの処理、そして分析結果をわかりやすく伝えるスキルを習得します。
+            </p>
+            <div class="topic-card__tags" aria-label="含まれるツール・キーワード">
+              <span class="tag">Power Query</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">pandas</span>
+              <span class="tag">可視化</span>
+            </div>
+            <span class="topic-card__arrow" aria-hidden="true">→</span>
+          </li>
+
+          <!-- 業務改善 -->
+          <li class="topic-card topic-biz fade-in fade-in--delay-3" tabindex="0">
+            <div class="topic-card__header">
+              <div class="topic-card__icon" aria-hidden="true">⚙️</div>
+              <h3 class="topic-card__title">業務改善</h3>
+            </div>
+            <p class="topic-card__desc">
+              定型業務の見直し・業務フロー整理・自動化・テンプレート化・標準化・情報共有の仕組み作りなど、職場全体の生産性を上げる実践的な方法を学びます。
+            </p>
+            <div class="topic-card__tags" aria-label="含まれるツール・キーワード">
+              <span class="tag">業務フロー</span>
+              <span class="tag">自動化</span>
+              <span class="tag">テンプレート化</span>
+              <span class="tag">標準化</span>
+            </div>
+            <span class="topic-card__arrow" aria-hidden="true">→</span>
+          </li>
+
+          <!-- ノーコード・ローコード -->
+          <li class="topic-card topic-nc fade-in fade-in--delay-4" tabindex="0">
+            <div class="topic-card__header">
+              <div class="topic-card__icon" aria-hidden="true">🔗</div>
+              <h3 class="topic-card__title">ノーコード・ローコード</h3>
+            </div>
+            <p class="topic-card__desc">
+              プログラミング不要でシステムを構築するスキル。Power Automate・Power Apps・SharePoint Lists・Teams連携・クラウドサービス連携を実務ベースで習得できます。
+            </p>
+            <div class="topic-card__tags" aria-label="含まれるツール・キーワード">
+              <span class="tag">Power Automate</span>
+              <span class="tag">Power Apps</span>
+              <span class="tag">SharePoint</span>
+              <span class="tag">Teams連携</span>
+            </div>
+            <span class="topic-card__arrow" aria-hidden="true">→</span>
+          </li>
+
+          <!-- Python・データ分析 -->
+          <li class="topic-card topic-py fade-in fade-in--delay-5" tabindex="0">
+            <div class="topic-card__header">
+              <div class="topic-card__icon" aria-hidden="true">🐍</div>
+              <h3 class="topic-card__title">Python・データ分析</h3>
+            </div>
+            <p class="topic-card__desc">
+              プログラミング未経験から始められる初心者向けPython入門。データ処理・集計・グラフ作成など、実務で役立つ分析スキルを段階的に習得します。
+            </p>
+            <div class="topic-card__tags" aria-label="含まれるツール・キーワード">
+              <span class="tag">Python入門</span>
+              <span class="tag">データ処理</span>
+              <span class="tag">グラフ作成</span>
+              <span class="tag">実務活用</span>
+            </div>
+            <span class="topic-card__arrow" aria-hidden="true">→</span>
+          </li>
+
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------
+         対象読者（こんな方に）
+    ---------------------------------------------------------- -->
+    <section class="section section--alt" id="audience" aria-labelledby="audience-heading">
+      <div class="container">
+
+        <header class="section__header fade-in">
+          <span class="section__eyebrow">For You</span>
+          <h2 class="section__title" id="audience-heading">こんな方におすすめです</h2>
+          <p class="section__desc">
+            特別な技術知識は不要です。「仕事をもっとうまくやりたい」という気持ちがあれば、どなたでも始められます。
+          </p>
+        </header>
+
+        <div class="target-grid">
+
+          <div class="target-card fade-in">
+            <h3 class="target-card__title">
+              <span aria-hidden="true">🎯</span> こんな方が特に多く学ばれています
+            </h3>
+            <ul class="target-list" role="list">
+              <li>生成AIを仕事で使い始めたいビジネスパーソン</li>
+              <li>プログラミング未経験だが業務を効率化したい方</li>
+              <li>Microsoft 365（Excel・Teams等）を日常的に使っている方</li>
+              <li>社内の業務改善・DXを担当しているが、何から始めるか迷っている方</li>
+              <li>AIを学んだものの、実務での使い方がわからない方</li>
+              <li>Excel・PowerPoint・Outlookの作業を減らしたい方</li>
+            </ul>
+          </div>
+
+          <div class="target-card fade-in fade-in--delay-2">
+            <h3 class="target-card__title">
+              <span aria-hidden="true">📌</span> こんなお悩みもサポートします
+            </h3>
+            <ul class="target-list" role="list">
+              <li>Pythonやデータ分析を基礎から学びたい</li>
+              <li>Power Automate／Power Platformを実務で活用したい</li>
+              <li>チームや部署にAI活用を広げたい管理職の方</li>
+              <li>社内研修・教育コンテンツの企画担当の方</li>
+              <li>AI導入における情報管理・セキュリティリスクを整理したい方</li>
+              <li>難しい言葉なく、ゆっくり学べる場所を探している方</li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------
+         発信チャンネル（Channels）
+    ---------------------------------------------------------- -->
+    <section class="section" id="channels" aria-labelledby="channels-heading">
+      <div class="container">
+
+        <header class="section__header fade-in">
+          <span class="section__eyebrow">Channels</span>
+          <h2 class="section__title" id="channels-heading">学べる場所・発信チャンネル</h2>
+          <p class="section__desc">
+            動画・記事・サンプルコード・SNSなど、あなたの学びのスタイルに合わせて選べます。
+          </p>
+        </header>
+
+        <ul class="channels-grid" role="list">
+
+          <!-- Udemy -->
+          <li>
+            <a
+              href="https://www.udemy.com/user/[YOUR-UDEMY-PROFILE]/"
+              class="channel-card channel-udemy fade-in"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Udemy — 実務で使えるオンライン講座（新しいタブで開きます）"
+            >
+              <div class="channel-card__icon" aria-hidden="true">🎓</div>
+              <span class="channel-card__name">Udemy</span>
+              <p class="channel-card__desc">実務で使えるオンライン講座。動画で体系的に学べます。</p>
+            </a>
+          </li>
+
+          <!-- YouTube -->
+          <li>
+            <a
+              href="https://www.youtube.com/@[YOUR-YOUTUBE-CHANNEL]"
+              class="channel-card channel-youtube fade-in fade-in--delay-1"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube — 業務改善Tips動画（新しいタブで開きます）"
+            >
+              <div class="channel-card__icon" aria-hidden="true">▶️</div>
+              <span class="channel-card__name">YouTube</span>
+              <p class="channel-card__desc">動画で学ぶ業務改善・AI活用Tips。無料で視聴できます。</p>
+            </a>
+          </li>
+
+          <!-- note -->
+          <li>
+            <a
+              href="https://note.com/[YOUR-NOTE-ACCOUNT]"
+              class="channel-card channel-note fade-in fade-in--delay-2"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="note — 記事・手順・テンプレート（新しいタブで開きます）"
+            >
+              <div class="channel-card__icon" aria-hidden="true">📝</div>
+              <span class="channel-card__name">note</span>
+              <p class="channel-card__desc">記事・手順・テンプレートを公開。読みながら実践できます。</p>
+            </a>
+          </li>
+
+          <!-- GitHub -->
+          <li>
+            <a
+              href="https://github.com/Ai-Stream"
+              class="channel-card channel-github fade-in fade-in--delay-3"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub — サンプルコード・テンプレート（新しいタブで開きます）"
+            >
+              <div class="channel-card__icon" aria-hidden="true">💻</div>
+              <span class="channel-card__name">GitHub</span>
+              <p class="channel-card__desc">サンプルコード・テンプレートを無料公開。そのまま使えます。</p>
+            </a>
+          </li>
+
+          <!-- X -->
+          <li>
+            <a
+              href="https://x.com/[YOUR-X-ACCOUNT]"
+              class="channel-card channel-x fade-in fade-in--delay-4"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X（旧Twitter） — AI・業務改善Tips（新しいタブで開きます）"
+            >
+              <div class="channel-card__icon" aria-hidden="true">𝕏</div>
+              <span class="channel-card__name">X（旧Twitter）</span>
+              <p class="channel-card__desc">短いAI・業務改善Tips。スキマ時間に読める情報を発信します。</p>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------
+         CTAバナー
+    ---------------------------------------------------------- -->
+    <section class="cta-banner" aria-labelledby="cta-heading">
+      <div class="container">
+        <h2 class="cta-banner__title" id="cta-heading">
+          今日から、AIを仕事に取り入れてみませんか？
+        </h2>
+        <p class="cta-banner__desc">
+          難しいことはありません。最初の一歩は、無料のコンテンツから始められます。
+        </p>
+        <div class="cta-banner__actions">
+          <!-- ====== CTAリンクURLは下記を差し替え ====== -->
+          <a
+            href="https://www.youtube.com/@[YOUR-YOUTUBE-CHANNEL]"
+            class="btn btn--primary btn--lg"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            無料動画を見る（YouTube）
+          </a>
+          <a
+            href="https://note.com/[YOUR-NOTE-ACCOUNT]"
+            class="btn btn--hero-outline btn--lg"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            記事を読む（note）
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       フッター
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+
+        <!-- ブランド情報 -->
+        <div class="footer-brand">
+          <a href="index.html" class="footer-brand__logo" aria-label="ZAI WorkLab トップページ">
+            <img
+              src="assets/images/logo.jpeg"
+              alt="ZAI WorkLab ロゴ"
+              class="footer-brand__logo-img"
+              width="38"
+              height="38"
+            >
+            <span class="footer-brand__name">ZAI <span>WorkLab</span></span>
+          </a>
+          <p class="footer-brand__desc">
+            AIを、一部の専門家の技術から、<br>
+            すべてのビジネスパーソンの日常的な仕事道具へ。
+          </p>
+          <nav aria-label="ソーシャルリンク">
+            <ul class="footer-social" role="list">
+              <!-- ====== ソーシャルURLは下記を差し替え ====== -->
+              <li>
+                <a
+                  href="https://www.youtube.com/@[YOUR-YOUTUBE-CHANNEL]"
+                  class="footer-social__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="YouTube"
+                >▶</a>
+              </li>
+              <li>
+                <a
+                  href="https://x.com/[YOUR-X-ACCOUNT]"
+                  class="footer-social__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="X（旧Twitter）"
+                >𝕏</a>
+              </li>
+              <li>
+                <a
+                  href="https://note.com/[YOUR-NOTE-ACCOUNT]"
+                  class="footer-social__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="note"
+                >n</a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/Ai-Stream"
+                  class="footer-social__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                >⌨</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- サイト内リンク -->
+        <nav aria-label="サイトマップ">
+          <h3 class="footer-nav__title">サイト</h3>
+          <ul class="footer-nav__list" role="list">
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="#topics">学べるテーマ</a></li>
+            <li><a href="#channels">発信チャンネル</a></li>
+            <li><a href="about.html">このサイトについて</a></li>
+          </ul>
+        </nav>
+
+        <!-- 外部リンク -->
+        <nav aria-label="外部リンク">
+          <h3 class="footer-nav__title">チャンネル</h3>
+          <ul class="footer-nav__list" role="list">
+            <!-- ====== 外部URLは下記を差し替え ====== -->
+            <li><a href="https://www.udemy.com/user/[YOUR-UDEMY-PROFILE]/" target="_blank" rel="noopener noreferrer">Udemy 講座</a></li>
+            <li><a href="https://www.youtube.com/@[YOUR-YOUTUBE-CHANNEL]" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <li><a href="https://note.com/[YOUR-NOTE-ACCOUNT]" target="_blank" rel="noopener noreferrer">note</a></li>
+            <li><a href="https://github.com/Ai-Stream" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://x.com/[YOUR-X-ACCOUNT]" target="_blank" rel="noopener noreferrer">X（旧Twitter）</a></li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <!-- コピーライト -->
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          &copy; <span id="copyright-year">2025</span> ZAI WorkLab. All rights reserved.
+        </p>
+        <p class="footer-copyright">
+          <!-- ====== プライバシーポリシー等のリンクを下記に追加 ====== -->
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // 著作権年を自動更新
+    document.getElementById('copyright-year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
