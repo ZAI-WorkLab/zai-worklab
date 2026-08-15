@@ -11,7 +11,7 @@ VS Code で `Ctrl+Shift+H`（検索と置換）を開き、以下を順番に置
 | `[YOUR-NOTE-ACCOUNT]` | noteのアカウント名 | index.html / about.html |
 | `[YOUR-X-ACCOUNT]` | Xのアカウント名（@なし） | index.html / about.html |
 
-※ `[YOUR-GITHUB-USERNAME]` は `Ai-Stream` に置換済み。
+※ `[YOUR-GITHUB-USERNAME]` は `ZAI-WorkLab` に置換済み。
 
 ---
 
@@ -20,7 +20,7 @@ VS Code で `Ctrl+Shift+H`（検索と置換）を開き、以下を順番に置
 `index.html` と `about.html` の `<head>` 内にある以下の行を確認・修正する。
 
 ```
-og:url → https://Ai-Stream.github.io/zai-worklab/
+og:url → https://ZAI-WorkLab.github.io/zai-worklab/
 og:image → ロゴ画像のフルURL（GitHub Pages公開後に確定）
 ```
 
@@ -38,12 +38,12 @@ git push -u origin main
 
 ## 4. GitHub Pages の設定
 
-1. GitHubリポジトリ（https://github.com/Ai-Stream/zai-worklab）の **Settings** を開く
+1. GitHubリポジトリ（https://github.com/ZAI-WorkLab/zai-worklab）の **Settings** を開く
 2. 左メニューの **Pages** をクリック
 3. **Source** → `Deploy from a branch` を選択
 4. **Branch** → `main` ／ フォルダ → `/ (root)` を選択
 5. **Save** をクリック
-6. 数分後に公開URL（`https://Ai-Stream.github.io/zai-worklab/`）が表示される
+6. 数分後に公開URL（`https://ZAI-WorkLab.github.io/zai-worklab/`）が表示される
 
 ---
 
@@ -61,4 +61,4 @@ git push -u origin main
 ---
 
 > **ファイルの場所：** `C:\Users\nttf_\Documents\zai-worklab\`  
-> **公開URL（予定）：** `https://Ai-Stream.github.io/zai-worklab/`
+> **公開URL（予定）：** `https://ZAI-WorkLab.github.io/zai-worklab/`

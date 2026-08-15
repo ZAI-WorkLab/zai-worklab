@@ -39,7 +39,7 @@ zai-worklab-site/
 5. **Save** をクリックすると数分後に公開されます
 
 公開 URL 例:  
-`https://Ai-Stream.github.io/zai-worklab-site/`
+`https://ZAI-WorkLab.github.io/zai-worklab-site/`
 
 ---
 
@@ -49,7 +49,7 @@ zai-worklab-site/
 
 | プレースホルダー | 変更箇所 |
 |---|---|
-| `Ai-Stream` | `index.html` / `about.html` のOGP URL・GitHub リンク |
+| `ZAI-WorkLab` | `index.html` / `about.html` のOGP URL・GitHub リンク |
 | `[YOUR-UDEMY-PROFILE]` | Udemy プロフィール URL |
 | `[YOUR-YOUTUBE-CHANNEL]` | YouTube チャンネル URL |
 | `[YOUR-NOTE-ACCOUNT]` | note アカウント URL |
